@@ -20,5 +20,5 @@ a{color:var(--accent)}
 .muted{color:var(--muted);font-size:.9rem}
 .btn{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:14px}
 footer{text-align:center;color:var(--muted);font-size:.85rem;margin-top:24px}
-html[data-lang=en] [lang=cs],html[data-lang=cs] [lang=en]{display:none}
+html[data-lang=en] [lang]:not([lang=en]),html[data-lang=cs] [lang]:not([lang=cs]),html[data-lang=sk] [lang]:not([lang=sk]){display:none}
 @media(max-width:480px){.card{padding:24px 20px;border-radius:20px}h1{font-size:1.6rem}}
